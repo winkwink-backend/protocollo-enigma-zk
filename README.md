@@ -1,4 +1,5 @@
 ## Protocollo Enigma (V9.2) / Enigma Protocol (V9.2)
+https://doi.org/10.5281/zenodo.25206156
 
 **Aggregazione Verificabile Privacy-Preserving su secp256k1 con Validatore Stateless, Chiavi Efimere e Garanzie Algebriche di Non-Deducibilità**  
 *Privacy-Preserving Verifiable Aggregation on secp256k1 with Stateless Validator, Ephemeral Keys, and Algebraic Non-Deducibility Guarantees*
