@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or reference the Enigma Protocol specification, please cite it as below."
+title: "Enigma Protocol (V9.2): Privacy-Preserving Verifiable Aggregation on secp256k1 with Stateless Validator, Ephemeral Keys, and Algebraic Non-Deducibility Guarantees"
+version: "9.2"
+date-released: "2026-12-14"
+authors:
+  - name: "winkwink-backend"
+repository-code: "https://github.com/winkwink-backend/protocollo-enigma-zk"
+keywords:
+  - secp256k1
+  - Zero-Knowledge Proofs
+  - Pedersen Commitment
+  - Lifted ElGamal
+  - Schnorr Signatures
+  - Privacy-Preserving Aggregation
+  - Stateless Validator
+license: MIT
